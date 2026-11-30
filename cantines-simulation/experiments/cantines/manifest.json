@@ -1,0 +1,12 @@
+{
+  "experiment": "cantines",
+  "version": "1.0.0",
+  "dataOrigin": "synthetic",
+  "frozenSeed": 20261130,
+  "sourceSha256": "bfbce041c13980322c723e0fb9e443a7821665ece7a602e1692704548fec4974",
+  "protocolSha256": "ce18ab2b7a214bcd819c1d3c06e103d1102df88c5aaa0c52038c9cd935516659",
+  "commands": [
+    "node experiments/cantines/run.mjs",
+    "node --test experiments/cantines/engine.test.mjs"
+  ]
+}
