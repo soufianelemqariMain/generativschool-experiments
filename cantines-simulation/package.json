@@ -1,0 +1,24 @@
+{
+  "name": "generativschool-cantines-simulation",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Expérience de cantine sur données synthétiques et scène Three.js déterministe.",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "dev": "vite --host 127.0.0.1 --open /viewer.html",
+    "build": "vite build",
+    "preview": "vite preview --host 127.0.0.1 --open /viewer.html",
+    "experiment": "node experiments/cantines/run.mjs",
+    "verify": "node experiments/cantines/run.mjs --check",
+    "test": "node --test experiments/cantines/engine.test.mjs"
+  },
+  "dependencies": {
+    "three": "0.160.1"
+  },
+  "devDependencies": {
+    "vite": "5.4.19"
+  }
+}

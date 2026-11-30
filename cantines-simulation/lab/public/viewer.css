@@ -1,0 +1,1 @@
+.viewer-head,.viewer-foot{max-width:1100px;margin:auto;padding:32px clamp(20px,4vw,64px)}.viewer-head h1{font-size:clamp(36px,5vw,64px);max-width:20ch}.viewer-head p{max-width:65ch}.viewer-foot{font-size:15px}.standalone .viewer-head,.standalone .viewer-foot{display:none}
